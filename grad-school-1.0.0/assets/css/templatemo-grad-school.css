@@ -1592,3 +1592,37 @@ footer p a:hover {
     letter-spacing: 0.25px;
   }
 }
+
+/* YoungXCode identity and responsive refinements */
+.main-header .logo { display:flex; flex-direction:column; justify-content:center; line-height:1.05; padding-top:8px; }
+.main-header .logo a { font-size:28px; letter-spacing:.4px; }
+.yx-header-credit { display:block; color:rgba(255,255,255,.78); font-size:9px; font-weight:600; letter-spacing:1.25px; text-transform:uppercase; margin-top:6px; }
+.main-header { background:rgba(13,25,45,.97); box-shadow:0 8px 30px rgba(0,0,0,.16); }
+.main-menu li a { transition:color .2s ease,border-color .2s ease; }
+.main-menu li a:hover { color:#f5a425; }
+.main-banner .caption h2 { line-height:1.12; }
+.yx-contact-card { min-height:422px; height:100%; padding:48px; background:#fff; border-radius:8px; display:flex; flex-direction:column; justify-content:center; box-shadow:0 18px 55px rgba(0,0,0,.16); color:#172238; }
+.yx-contact-card .yx-kicker { color:#d58b18; font-size:11px; font-weight:800; letter-spacing:2px; }
+.yx-contact-card h3 { color:#172238; font-size:30px; font-weight:800; margin:18px 0 12px; }
+.yx-contact-card p { color:#667085; font-size:14px; line-height:1.8; margin:10px 0; }
+.yx-contact-card a { color:#172f55; font-weight:700; margin:7px 0; }
+.yx-contact-card .yx-map-link { display:inline-block; margin-top:18px; color:#d58b18; }
+footer { background:#0d192d; padding:32px 0; }
+footer p { color:rgba(255,255,255,.72); line-height:2; }
+footer a,.yx-footer-credit { color:#f5a425; font-weight:700; }
+.yx-footer-credit { letter-spacing:.5px; }
+section.contact { padding-bottom:90px; }
+section.contact .section-heading h2:before { background:rgba(255,255,255,.12); }
+@media (max-width:950px) {
+ .main-header .logo { padding-left:24px!important; }
+ .main-header .logo a { font-size:23px; }
+ .yx-header-credit { font-size:8px; }
+ .main-header { height:auto; min-height:80px; }
+ .main-menu { padding-right:0!important; }
+}
+@media (max-width:600px) {
+ .main-banner .caption { width:92%; }
+ .main-banner .caption h2 { font-size:34px; }
+ .yx-contact-card { min-height:340px; padding:30px 24px; }
+ .yx-contact-card h3 { font-size:25px; }
+}
